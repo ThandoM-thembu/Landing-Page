@@ -11,3 +11,9 @@ body{
     color: #f9faf8;
     font-weight: 900;
 }
+
+.header-link,
+.hero-secondary-text{
+    font-size: 18px;
+    color: #e5e7eb;
+}
