@@ -18,7 +18,13 @@ body{
     color: #e5e7eb;
 }
 
-.left{
+.Hero-logo-text{
     font-size: 24px;
     color: #f9faf8;
+}
+
+.information-header-text{
+    font-size: 36px;
+    color: #1f2937;
+    font: 900;
 }
