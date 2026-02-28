@@ -32,3 +32,9 @@ body{
 .quote-section{
     background-color: #e5e7eb;
 }
+
+.quote-text{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
