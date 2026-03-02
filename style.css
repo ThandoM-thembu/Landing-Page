@@ -84,3 +84,23 @@ ul{
     justify-content: space-between;
 
 }
+
+.Hero-logo-text{
+    padding-left: 40px;
+}
+
+.right{
+    padding-right: 40px;
+    
+}
+
+.left-one{
+    border: 1px solid red;
+ 
+}
+
+.right-one{
+    border: 1px solid red;
+
+}
+
