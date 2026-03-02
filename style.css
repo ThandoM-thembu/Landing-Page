@@ -81,7 +81,7 @@ ul{
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    
 
 }
 
@@ -96,11 +96,13 @@ ul{
 
 .left-one{
     border: 1px solid red;
+    padding-left: 40px;
  
 }
 
 .right-one{
     border: 1px solid red;
+    padding-right: 40px;
 
 }
 
