@@ -52,3 +52,24 @@ body{
     display: flex;
     flex-direction: column;
 }
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.container-one{
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+  
+
+
+}
+
+ul{
+    display: flex;
+}
