@@ -82,6 +82,7 @@ ul{
     flex-direction: row;
     align-items: center;
     
+    
 
 }
 
@@ -106,3 +107,25 @@ ul{
 
 }
 
+.container-three{
+    border: 1px solid red;
+    text-align: center;
+}
+
+.information-header-text{
+    border: 1px solid red;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+.info{
+   border: 1px solid red; 
+   max-width: 50px;
+}
+
+.container-three-info{
+   border: 1px solid red; 
+   display: flex;
+   justify-content: center;
+   gap: 52px
+}
