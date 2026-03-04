@@ -48,6 +48,12 @@ body{
     color: #f9faf8;
 }
 
+button{
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
 body{
     display: flex;
     flex-direction: column;
@@ -65,8 +71,8 @@ body{
     justify-content: space-between;
     flex-direction: row;
     align-items: center;
+    
   
-
 
 }
 
