@@ -39,7 +39,7 @@ body{
     font-weight: 300;
 }
 
-.box, .sign-up{
+.box, .sign-up, .box-one, .sign-up-box{
     background-color: #3882f6;
     color: #f9faf8;
 }
@@ -144,4 +144,33 @@ ul{
 
 .quote-text{
   border: 1px solid red;  
+}
+
+.container-four{
+    border: 1px solid red;
+    display: flex;
+    justify-content: center;
+  
+}
+
+.box-one{
+   border: 1px solid red; 
+   display: flex;
+   flex-direction: column;
+   padding-right: 30px;
+}
+
+.box{
+   border: 1px solid red; 
+   display: flex; 
+   
+}
+
+.sign-up-box{
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+
 }
