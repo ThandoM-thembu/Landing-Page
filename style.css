@@ -129,3 +129,19 @@ ul{
    justify-content: center;
    gap: 52px
 }
+
+.quote-section{
+    border: 1px solid red; 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quote-text-section{
+   border: 1px solid red; 
+}
+
+.quote-text{
+  border: 1px solid red;  
+}
