@@ -23,6 +23,11 @@ body{
     color: #f9faf8;
 }
 
+img{
+    width: 400px;
+    height: 200px;
+}
+
 .information-header-text{
     font-size: 36px;
     color: #1f2937;
