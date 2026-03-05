@@ -24,9 +24,11 @@ body{
 }
 
 img{
-    width: 400px;
-    height: 200px;
+    width: auto;
+    height: 100px;
 }
+
+
 
 .information-header-text{
     font-size: 36px;
