@@ -40,6 +40,16 @@ img{
     background-color: #e5e7eb;
 }
 
+.container-quote{
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.quote-text-section{
+    font-size: 25px;
+    
+}
+
 .quote-text{
     font-size: 15px;
     color: #1f2937;
@@ -156,7 +166,7 @@ ul{
     align-items: center;
 }
 
-.container-section{
+.container-quote{
  border: 1px solid red;   
  display: flex;
  flex-direction: column;
@@ -201,7 +211,7 @@ ul{
 }
 
 .footer{
-    position: fixed;
+    
     bottom: 0;
     left: 0;
     right: 0;
