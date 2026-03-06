@@ -41,7 +41,7 @@ img{
 }
 
 .quote-text{
-    font-size: 36px;
+    font-size: 15px;
     color: #1f2937;
     font-weight: 300;
 }
@@ -154,6 +154,13 @@ ul{
     justify-content: center;
     flex-direction: column;
     align-items: center;
+}
+
+.container-section{
+ border: 1px solid red;   
+ display: flex;
+ flex-direction: column;
+ align-items: end;
 }
 
 .quote-text-section{
