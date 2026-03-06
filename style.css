@@ -185,7 +185,15 @@ ul{
     border: 1px solid red;
     display: flex;
     justify-content: center;
+   
   
+}
+
+.container-four-box{
+    border: 1px solid red;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    display: flex;
 }
 
 .box-one{
@@ -193,11 +201,16 @@ ul{
    display: flex;
    flex-direction: column;
    padding-right: 30px;
+   padding-top: 25px;
+   padding-bottom: 25px;
+
 }
 
 .box{
    border: 1px solid red; 
-   display: flex; 
+   display: flex;
+   padding-top: 25px;
+   padding-bottom: 25px; 
    
 }
 
