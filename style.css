@@ -143,9 +143,18 @@ ul{
     margin-top: 16px;
 }
 
+img{
+    border-radius: 5px;
+}
+
+.img{
+    border: 3px solid #3882f6;
+}
+
 .info{
     
    max-width: 200px;
+   border-radius: 30px;
 }
 
 .container-three-info{
